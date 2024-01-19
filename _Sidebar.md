@@ -1,5 +1,5 @@
 # Tech Portfolio
-[[Home]]
+## [[Home]]
 * [[ECAT Work]]
 * [[SYS-255-01]]
 * [[FOR-100-02]]
