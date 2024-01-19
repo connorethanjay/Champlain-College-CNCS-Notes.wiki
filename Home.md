@@ -9,3 +9,9 @@ My name is Connor. I'm an expected 2027 Graduate of Champlain College, and an Ne
 ## Why 2022? Why not 2021 or 2023?
 
 While I did start working with computer networks in my junior year and not my senior year, my progress got more notable in 2022. I was tasked with renovating the student Networking and Cybersecurity lab of my voc-tech school before graduation. In the end, I had installed multiple vendor neutral servers, most of which I built myself, more than 15 Cisco enterprise switches and routers for each rack, and multiple Cisco ASAs.
+
+## Documentation
+* [[ECAT Work]]
+* [[SYS-255-01 (Sysadmin-01 | Spring 2024)]]
+* [[FOR-100-02 (Intro to Digital Forensics | Spring 2024)]]
+* [[SEC-250-03 (Computer and Network Security | Spring 2024)]]
