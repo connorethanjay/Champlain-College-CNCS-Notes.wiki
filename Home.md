@@ -12,6 +12,6 @@ While I did start working with computer networks in my junior year and not my se
 
 ## Documentation
 * [[ECAT Work]]
-* [[SYS-255-01 (Sysadmin-01 | Spring 2024)]]
-* [[FOR-100-02 (Intro to Digital Forensics | Spring 2024)]]
-* [[SEC-250-03 (Computer and Network Security | Spring 2024)]]
+* [[SYS-255-01]]
+* [[FOR-100-02]]
+* [[SEC-250-03]]
