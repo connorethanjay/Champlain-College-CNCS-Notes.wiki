@@ -12,3 +12,11 @@
    * Leahy IT Engineer accounts are AD Domain Admin accounts and can reset passwords for other employees, or add employees to groups.
    * Domain Admin accounts do not have power over items within the Operating System that are not associated with Active Directory. A domain admin could install a program or driver for a computer within that domain, but if it has not been connected to the domain yet (right after being re-imaged for example) you would use local admin credentials.
 * Local Administrators have power over the Operating System based on what access they are given, however they have NO power over AD as they are not associated with it, but rather associated with the single computer that the account is on.
+## DNS
+* Note that A is for IPv4 while AAAA is for IPv6.
+* While you can resolve for an IP Address by it's hostname with an A or AAAA record, you need a reverse lookup zone to get a Hostname from the IP address.
+   ** After creating the reverse lookup zone, update your pointer records.
+
+## Notes going forward
+* Look into nslookup, it seems to be a very useful command and could help a lot more in the future if I proceed down a systems administrator route.
+* Look into Powershell scripting within the next couple days.
