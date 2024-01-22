@@ -7,3 +7,8 @@
 * Forest and Trees - A forest is the highest level of organization within Active Directory. In comparison, a Tree may be a subdomain of that. Let's make up a domain name.
    * Connor.org and Morgan.org will be the example.
    * If both Connor.org and Morgan.org have sub-domains like sales.connor.org, those subdomains are Trees, while the main domains are forests.
+## Domain Admin Accounts compared to Local Admin Accounts
+* Domain Administrators have power over items within the AD Domain.
+   * Leahy IT Engineer accounts are AD Domain Admin accounts and can reset passwords for other employees, or add employees to groups.
+   * Domain Admin accounts do not have power over items within the Operating System that are not associated with Active Directory. A domain admin could install a program or driver for a computer within that domain, but if it has not been connected to the domain yet (right after being re-imaged for example) you would use local admin credentials.
+* Local Administrators have power over the Operating System based on what access they are given, however they have NO power over AD as they are not associated with it, but rather associated with the single computer that the account is on.
