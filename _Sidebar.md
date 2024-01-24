@@ -1,6 +1,6 @@
 # Tech Portfolio
 ## [[Home]]
-* [[ECAT Work]]
+* [[Eastern Center for Arts and Technology]]
 * [[Leahy Center]]
 * [[SYS-255-01]]
 * [[FOR-100-02]]
