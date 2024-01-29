@@ -1,6 +1,5 @@
 # Linux introduction
-I daily drive linux on my machines that are Windows from the manufacturer, however I am currently without a Linux machine for some time.
-
+I daily drive linux on my machines that are Windows from the manufacturer, however I am currently without a Linux machine for some time. By late Monday I should have my Thinkpad!
 
 ## Commands
 
