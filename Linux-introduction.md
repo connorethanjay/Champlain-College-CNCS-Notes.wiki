@@ -1,5 +1,5 @@
 # Linux introduction
-I daily drive linux on my machines that are Windows from the manufacturer, however I am currently without a Linux machine for some time. By late Monday I should have my Thinkpad!
+I daily drive linux on my machines that are Windows from the manufacturer, however I have been without a daily Linux machine for some time. My new machine should be here soon.
 ## Networking on CentOS
 * While logged in as root, open nmtui using the cli, then select edit a connection
 * ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/3d45f73a-432d-45a3-aebe-f8c33e4218e4)
@@ -24,3 +24,5 @@ grep: searches for a line with a specific string (or just specific text) within 
 
 ## Poorly edited screenshot showing the commands being used
 ![Screenshot 2024-01-28 at 9 02 33 PM](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/f2cf7b99-1aa4-40ba-8e3a-b7dda817c057)
+
+![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/1a579333-8f10-45cc-b673-04cdd9de54f3)
