@@ -20,7 +20,7 @@ I daily drive linux on my machines that are Windows from the manufacturer, howev
 
 * head & tail: Each of these print in the terminal the first or last ten lines of a file, example being a text file. It functions like the cat command. You can change the amount of lines you want displayed using the -n# or -# option.
 
-grep: searches for a line with a specific string (or just specific text) within a file.
+* grep: searches for a line with a specific string (or just specific text) within a file.
 
 ## Poorly edited screenshot showing the commands being used
 ![Screenshot 2024-01-28 at 9 02 33 PM](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/f2cf7b99-1aa4-40ba-8e3a-b7dda817c057)
