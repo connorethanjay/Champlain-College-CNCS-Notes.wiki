@@ -1,5 +1,17 @@
 # Linux introduction
 I daily drive linux on my machines that are Windows from the manufacturer, however I am currently without a Linux machine for some time. By late Monday I should have my Thinkpad!
+## Networking on CentOS
+* While logged in as root, open nmtui using the cli, then select edit a connection
+* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/3d45f73a-432d-45a3-aebe-f8c33e4218e4)
+* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/21efa117-19a1-44e9-8654-024a54ac9db2)
+* Select your NIC/adapter you want to use
+* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/7fe726de-fd2f-45ea-a84b-650f74d2e053)
+* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/b716d7c1-bade-44cd-be90-f76e47140556)
+* In this case, we will use the address scheme given to us. 
+     * Our IP should be 10.0.5.3.
+     * Our gateway should be our Pfsense firewall of .5.2
+     * Our DNS server should be our AD server of .5.5. 
+     * We will also input a search domain of “yourname.local” (in this case, my name) to follow the same format as the other hosts on the network.
 
 ## Commands
 
