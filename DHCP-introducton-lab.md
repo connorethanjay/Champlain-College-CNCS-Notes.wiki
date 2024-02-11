@@ -20,3 +20,4 @@
     * --reload
     * --add-service=(blank)
     * --add-service=(blank) --permanent
+## Brief DHCP Packet Analysis
