@@ -10,7 +10,8 @@
 * :w to write changes, :wq to write changes and quit.
 * ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/ae14b8ab-a983-4dc1-af57-f42d57ec1820)
 * ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/a1c3e1f5-1071-452b-a8fe-532b37ebed02)
-* Note: I specified lease time as per lab instructions of 1 hour default / 4 hours maximum.
+* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/27991bbd-f58c-4b4b-9b49-1726f058d62a)
+* Spent like thirty minutes trying to get DHCPD to recognize the new lease time. Note: I specified lease time as per lab instructions of 1 hour default / 4 hours maximum.
 ## Firewalld
 * Firewall daemon | firewall-cmd is the command line client for firewalld and provides a method to manage the configurations.
 * firewall-cmd --list-all (run as sudouser) shows the default firewall rules.
@@ -21,3 +22,13 @@
     * --add-service=(blank)
     * --add-service=(blank) --permanent
 ## Brief DHCP Packet Analysis
+* ![Screenshot from 2024-02-12 13-53-37](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/8ab41462-9535-4466-9d49-38997121ec48)
+   * All packets highlighted
+* ![Screenshot from 2024-02-12 13-54-02](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/ea182b09-3adf-4783-b81e-993eb39e3e14)
+   * Discover packet, note that this packet's data focuses on the host rather than the server.
+* ![Screenshot from 2024-02-12 13-54-20](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/3920aef3-ade3-43ba-83ab-5340b099f587)
+   * Offer packet, new lease time & has various specified options in DHCPD's configuration.
+* ![Screenshot from 2024-02-12 13-54-37](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/b8e27586-aabe-4204-ad30-a4df82259cf0)
+   * Request packet, DNS info has been appended & FQDN as well.
+* ![Screenshot from 2024-02-12 13-54-44](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/f490f370-2d63-471f-a3f2-83367535fd5d)
+   * Acknowledgement packet, info has been "confirmed".
