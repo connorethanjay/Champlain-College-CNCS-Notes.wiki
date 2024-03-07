@@ -9,12 +9,6 @@
 * Allowing the ports (HTTP, HTTPS)
 * ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/edbf0d7b-fc60-4d2d-ae60-e1a79673cda7)
 * Starting the apache service
-# Realm / Linux AD Join
-Install the following:
-* sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
-* Input domain administrator credentials & domain name
-* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/f1ab5072-8162-42c4-9840-de7a1b9d2b40)
-* List domain properties with "realm list"
-* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/a7c7ebb5-f924-4d69-b5ff-071b3d0998b0)
-
-
+* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/b985d18a-4515-46ec-b72a-0132b66a1442)
+* ![image](https://github.com/JeC0nn0r/CNCS-Portfolio-2021-2027/assets/157050630/cacd692c-3eb6-4c5f-a1bf-6179f312d388)
+* Navigatable like so.
