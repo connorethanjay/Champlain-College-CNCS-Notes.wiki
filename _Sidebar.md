@@ -2,5 +2,5 @@
 ## [[Home]]
 * [[General]]
 * [[Projects]]
-* [[Classes]]
+* [[Classwork]]
 * [[Employment]]
