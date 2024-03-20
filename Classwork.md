@@ -11,4 +11,4 @@ Dual-Enrollment Non-Degree during High School
 B.S. in Computer Networking and Cybersecurity + Computer Digital Forensics Double Major
 * [[SYS-255-01]] - System Admin & Network Services I
 * [[FOR-100-02]] - Introduction to Cybercrime & Digital Forensics
-* [[SEC-250-03]] - Computer and Network Security
+* [[SEC-250-03]] - Computer & Network Security
