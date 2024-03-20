@@ -1,10 +1,10 @@
 # Classwork
 ## Montgomery County Community College / Eastern Center for Arts and Technology
 Dual-Enrollment Non-Degree during High School
-* [[CIS-158]] - Windows Server Administration and Support
+* [[CIS-158]] - Windows Server Administration & Support
 * [[CIS-170]] - CCNA 1 (Introduction to Networks)
-* [[CIS-171]] - CCNA 2 (Switching, Routing, and Wireless)
-* [[CIS-172]] - CCNA 3 (Enterprise Networking, Security, and Automation
+* [[CIS-171]] - CCNA 2 (Switching, Routing, & Wireless)
+* [[CIS-172]] - CCNA 3 (Enterprise Networking, Security, & Automation
 * [[CIS-208]] - Cisco Network Security
 
 ## Champlain College
