@@ -1,6 +1,9 @@
 # Tech Portfolio
 ## [[Home]]
 * [[General]]
+* [[Projects]]
+* [[Classes]]
+* [[Employment]]
 * [[Eastern Center for Arts and Technology]]
 * [[Leahy Center]]
 * [[SYS-255-01]]
