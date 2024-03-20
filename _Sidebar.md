@@ -1,6 +1,6 @@
 # Tech Portfolio
 ## [[Home]]
-* [[Cisco Networking]]
+* [[General]]
 * [[Eastern Center for Arts and Technology]]
 * [[Leahy Center]]
 * [[SYS-255-01]]
