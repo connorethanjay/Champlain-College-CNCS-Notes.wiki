@@ -12,3 +12,4 @@ B.S. in Computer Networking and Cybersecurity + Computer Digital Forensics Doubl
 * [[SYS-255-01]] - System Admin & Network Services I
 * [[FOR-100-02]] - Introduction to Cybercrime & Digital Forensics
 * [[SEC-250-03]] - Computer & Network Security
+* [[SEC-300-71]] - Radio Frequency Security
