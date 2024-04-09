@@ -15,5 +15,5 @@ To edit your profile, you would open it in Powershell ISE using "ise $profile". 
 ## Functions
 A function is multiple lines of code in one batch that can be reused.
 * function password([string] $Identity) {
-** Set-ADAccountPassword -Identity "$Identity"-Reset
+   * Set-ADAccountPassword -Identity "$Identity"-Reset
 }
