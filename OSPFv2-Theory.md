@@ -9,7 +9,7 @@ OSPF offers faster convergence and scales much better with larger (much larger!)
 
 * ASBR or autonomous system boundary router - The ASBR is a router that serves as a gateway for routers outside the OSPF domain, as well as those running with specific protocols such as EIGRP, BGP, and many others. This router must be capable of importing and translating different protocol routes into OSPF through "route redistribution".
 
-Route redistribution - The idea of two or more routing protocols sharing routing information, which is often used when connecting networks that use different routing protocols.
+* Route redistribution - The idea of two or more routing protocols sharing routing information, which is often used when connecting networks that use different routing protocols.
 
 ![image](https://github.com/JeC0nn0r/CNCS-Tech-Portfolio/assets/157050630/a2e86f02-1832-45aa-8cec-1478180b49d6)
 
@@ -18,7 +18,7 @@ Route redistribution - The idea of two or more routing protocols sharing routing
 
 * Stub Areas - A stub area is shielded from external routes but still receive information about networks that belong to other areas of the same OSPF domain.
 
-* NSSA Areas - 
+* NSSA Areas - Used to import BGP prefixes as a type 7 LSA instead of a type 5 LSA. All the routers in the area must be configured as NSSA
 # OSPF Routing Protocol Messages
 
 * Hello packet - OSPF-enabled routers send hello packets out all OSPF-enabled interfaces to determine if a neighbor is present. If a neighbor is present, the routers will attempt to establish a neighbor adjacency.
