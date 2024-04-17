@@ -74,3 +74,16 @@ OSPF offers faster convergence and scales much better with larger (much larger!)
 
 * LSA Type 11 = OSPF AS (Autonomous System) Scope Opaque LSA
 * OSPF LSA Type 11, referred to as OSPF AS (Autonomous System) Scope Opaque LSA, is utilized to transmit opaque data throughout the entire OSPF Autonomous System, allowing the exchange of custom information across the entire OSPF domain.
+---
+# LSA Header
+![image](https://github.com/JeC0nn0r/CNCS-Tech-Portfolio/assets/157050630/f383cf6d-0987-4480-b90c-e9792d53b990)
+* The 20-byte LSA header section contains the following fields:
+
+* LS Age: The number of seconds that have passed since the LSA was created (in seconds), indicating when the first LSA id was created and when it will be promoted.
+* Options: Indicates the OSPF features like tables.
+* LS Type: Defines the LSA types, like where which LSA is being used.
+* Link State ID: Identifies the network link between OSPF routers; mostly, we got to know about the IP Identification used by the OSPF process.
+* Advertising Router: It displays the origin router’s ID through which we can identify which process of OSPF is running on which router.
+* LS Sequence Number: A unique numeral to filter out outdated and redundant LS on each LSA packet.
+* LS Checksum: A specific digit supplied to LS for comparison and error detection.
+* Length: Represents LSA packet length, which means the actual size of that LSA is whichever the LSA is being generated.
