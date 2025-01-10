@@ -1,6 +1,12 @@
-# CNCS Tech Portfolio
+# Champlain College CNCS Notes
 
-This is the collective portfolio of my hands-on work with designing networks, such as student networking labs, and my logical work and studies. It spans from my junior year of high school, when I was working as an IT Support Technician, to my eventual graduation from Champlain College and beyond.
+This is a work-in-progress portfolio of my work at Champlain College and will include topics such as class labs and my notes.
+
+My Cisco CCNP Enterprise Certification Study and Skills Development Home-Lab (which are both becoming more actively maintained since I am actively learning new material in those topics) are linked below. 
+
+* [Cisco CCNP Enterprise Certification Study](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study)
+* [Skills Development Home-Lab](https://github.com/JellenHammer/Skills-Development-Home-Lab)
+
 
 ## Who am I?
 
