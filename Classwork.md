@@ -14,3 +14,5 @@ B.S. in Computer Networking and Cybersecurity
 * [[FOR-100-02]] - Introduction to Cybercrime & Digital Forensics
 * [[SEC-250-03]] - Computer & Network Security
 * [[SEC-300-71]] - Radio Frequency Security
+* [[SEC-350-01]] - Network and Security Controls
+* [[SEC-335-01]] - Ethical Hacking & Penetration Testing
