@@ -24,3 +24,7 @@ LAN Interface
 * ![image](https://github.com/user-attachments/assets/a7979d3e-eca3-4dd8-ac45-02c9216b106a)
 
 * ![image](https://github.com/user-attachments/assets/5472e7b5-2d0a-4540-b73e-790210c0c330)
+## End Notes
+The lab and lecture did not cause me any confusion. Waiting to get into more detailed and/or thorough material, which will hopefully challenge me. Last year and the year before that sadly did not.
+
+System Administration is not the field I want to work in, I want to work in Network Engineering > Potentially move into Designing Networks for Fortune 500 (Fortune 100?) companies. That is why I am focused on studying for the CCNP.
