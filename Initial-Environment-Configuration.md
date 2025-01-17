@@ -20,4 +20,7 @@ LAN Interface
 * Add an A record for FW01. If you already created a Reverse Lookup Zone, you can add the PTR record automatically. If not, you will need to create it for FW01 after creating a Reverse lookup zone.
 * ![image](https://github.com/user-attachments/assets/95da6120-8861-46f8-ae12-b0f885f17363)
 * Create a reverse lookup zone. Windows holds your hand through the process.
+  * We are creating a primary zone with the default options, so it is fine to click next until you get to the Network ID section. Type in your LAN network address (10.0.5) for the Network ID.
+* ![image](https://github.com/user-attachments/assets/a7979d3e-eca3-4dd8-ac45-02c9216b106a)
+
 * ![image](https://github.com/user-attachments/assets/5472e7b5-2d0a-4540-b73e-790210c0c330)
