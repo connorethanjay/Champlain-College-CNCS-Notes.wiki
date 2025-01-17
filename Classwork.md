@@ -1,4 +1,3 @@
-# Classwork
 ## Montgomery County Community College / Eastern Center for Arts and Technology
 Dual-Enrollment Non-Degree during High School (Focus in Computer Networking & Cybersecurity)
 > Currently revising and moving relevant materials over to [CCNP Enterprise Independent Study Repository](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study)
