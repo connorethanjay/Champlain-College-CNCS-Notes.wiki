@@ -1,6 +1,7 @@
 # Classwork
 ## Montgomery County Community College / Eastern Center for Arts and Technology
 Dual-Enrollment Non-Degree during High School (Focus in Computer Networking & Cybersecurity)
+> Currently revising and moving relevant materials over to [CCNP Enterprise Independent Study Repository](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study)
 * [[CIS-158]] - Windows Server Administration & Support
 * [[CIS-170]] - CCNA 1 (Introduction to Networks)
 * [[CIS-171]] - CCNA 2 (Switching, Routing, & Wireless)
@@ -9,10 +10,16 @@ Dual-Enrollment Non-Degree during High School (Focus in Computer Networking & Cy
 
 ## Champlain College
 B.S. in Computer Networking and Cybersecurity
-(Note, most of these course notes are not maintained)
+### Spring 2024
 * [[SYS-255-01]] - System Admin & Network Services I
 * [[FOR-100-02]] - Introduction to Cybercrime & Digital Forensics
 * [[SEC-250-03]] - Computer & Network Security
 * [[SEC-300-71]] - Radio Frequency Security
+### Fall 2024
+* [[FOR-120-01]] - Introduction to Digital Forensics Analysis
+* [[FOR-210-01]] - Operating Systems Fundamentals
+* [[SEC-260-01]] - Website and Application Security
+* [[SYS-320-03]] - Windows / Linux Automation and Scripting
+### Spring 2025
 * [[SEC-350-01]] - Network and Security Controls
 * [[SEC-335-01]] - Ethical Hacking & Penetration Testing
