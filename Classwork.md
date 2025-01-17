@@ -7,11 +7,10 @@ Dual-Enrollment Non-Degree during High School (Focus in Computer Networking & Cy
 * [[CIS-171]] - CCNA 2 (Switching, Routing, & Wireless)
 * [[CIS-172]] - CCNA 3 (Enterprise Networking, Security, & Automation
 * [[CIS-208]] - Cisco Network Security
-
 ## Champlain College
 B.S. in Computer Networking and Cybersecurity
 ### Spring 2024
-* [[SYS-255-01]] - System Admin & Network Services I
+* [[SYS-255-01]] - System Administration & Network Services I
 * [[FOR-100-02]] - Introduction to Cybercrime & Digital Forensics
 * [[SEC-250-03]] - Computer & Network Security
 * [[SEC-300-71]] - Radio Frequency Security
@@ -20,6 +19,8 @@ B.S. in Computer Networking and Cybersecurity
 * [[FOR-210-01]] - Operating Systems Fundamentals
 * [[SEC-260-01]] - Website and Application Security
 * [[SYS-320-03]] - Windows / Linux Automation and Scripting
+* [[SEC-300-72]] - Database Security (Fundamentals)
 ### Spring 2025
 * [[SEC-350-01]] - Network and Security Controls
 * [[SEC-335-01]] - Ethical Hacking & Penetration Testing
+* [[SYS-265-02]] - System Administration & Network Services II
