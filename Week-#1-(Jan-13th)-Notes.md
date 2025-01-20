@@ -8,3 +8,25 @@
 ## What is Passive Reconnaissance?
 * A method or attempt to gather information on a target (eg. a person or computer network) without directly interacting with the target. The data is to be collected from publicly available sources that do not alert the target.
 
+## theHarvester
+Usage: theHarvester -d **domain.tld** -b **all**
+
+Commonly used Flags:
+* -d, DOMAIN (Domain name to search)
+* -b, SOURCE (The source, eg. urlscan to search the domain with for information)
+
+Demo Screenshot:
+
+<img src=https://github.com/user-attachments/assets/4383bd01-3d86-4059-88c3-abaa5adf2b8c width=500px>
+
+## Metagoofil
+Usage: metagoofil -d **domain.tld** -t doc -f output.html
+
+Commonly used Flags:
+* -d, DOMAIN (Domain to search)
+* -t, FILE_TYPES (File types to download, eg. pdf or doc)
+* -f, SAVE_FILE (Saves HTML links to file)
+
+Demo Screenshot:
+
+<img src=https://github.com/user-attachments/assets/c100f813-0c67-490b-90a7-7d0e913fcb14 width=500px>
