@@ -1,4 +1,4 @@
-# Tech Portfolio
+# Champlain College CNCS Notes
 ## [[Home]]
 * [[General]]
 * [[Projects]]
