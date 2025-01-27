@@ -39,6 +39,13 @@ NMAP will send "arp pings" (Reverse ARP Requests?) which can be disabled using -
 ### Ping Sweep Script #3
   * Uses a for loop with a range of 2 to 50 in combination with nmap to ping scan (without DNS resolution) each address, uses awk to cut and select the desired field and then directs the results to a text file.
 * <img src=https://github.com/user-attachments/assets/6c59dfaf-98b6-442b-bdb3-98d207dc4712 width=500px>
-### Reflection
+### Reflection for Host Discovery Lab
 * I had trouble with fping initially, but I realized if I narrowed down the flags I was using, it would make things much easier.
 * Same problem above applies to the NMAP script I made, more so that it took me a minute to think to use awk.
+## Port Scanning Lab #1
+
+### Port Scanner Script #1
+Selects a text file for hosts and ports to scan for. Writes "host, port" at the top, then for each host in the host file & for each port in the port file, it will timeout .1 second and make a TCP connection to those IPs on those ports to see if they are active. It will write the active ports.
+* <img src=https://github.com/user-attachments/assets/1e880e84-18c7-4193-ac8d-e056c5f34953 width=600px>
+
+* <img src=https://github.com/user-attachments/assets/ab12f501-af1c-42f4-9185-1be496a2b07d width=500px>
