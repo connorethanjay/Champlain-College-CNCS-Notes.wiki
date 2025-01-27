@@ -24,3 +24,11 @@ The default NMAP scan is a scan with an ICMP echo request, TCP SYN packet to por
 * -p - Port selection eg. 1-1023. -p- is a shortcut for 1-65535.
 ## ARP Ping-Host Discovery
 NMAP will send "arp pings" (Reverse ARP Requests?) which can be disabled using --disable-arp-ping. ARP is often blocked on networks.
+
+## Host Discovery Lab
+
+* Ping Sweep Script #1
+  * Uses a for loop with a range of 2 to 50 to ping one packet to each address, greps for lines with wanted information (cutting and trimming unwanted strings) then forwarding the results to a text file.
+* <img src=https://github.com/user-attachments/assets/058ba782-f64a-49f4-ae5a-9d49a63dc31b width=500px>
+* <img src=https://github.com/user-attachments/assets/03cccacb-0641-473d-9ba6-786c8bafd844 width=500px>
+
