@@ -22,6 +22,8 @@ The default NMAP scan is a scan with an ICMP echo request, TCP SYN packet to por
 * -sO - Protocol scan
 * -sL - DNS scan
 * -p - Port selection eg. 1-1023. -p- is a shortcut for 1-65535. Example = 3389 (RDP)
+* -A - Aggressive Detection - Combines option -sV for Service version detection and option -o for OS detection.
+
 ## ARP Ping-Host Discovery
 NMAP will send "arp pings" (Reverse ARP Requests?) which can be disabled using --disable-arp-ping. ARP is often blocked on networks.
 
