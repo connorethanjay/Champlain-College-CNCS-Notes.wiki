@@ -49,3 +49,6 @@ Selects a text file for hosts and ports to scan for. Writes "host, port" at the 
 * <img src=https://github.com/user-attachments/assets/1e880e84-18c7-4193-ac8d-e056c5f34953 width=600px>
 
 * <img src=https://github.com/user-attachments/assets/ab12f501-af1c-42f4-9185-1be496a2b07d width=500px>
+### What is /dev/tcp?
+
+/dev/tcp is a file used to establish network connections or communicate with a remote server. It is not listed in the /dev folder, but it is typically used as a “file descriptor” that is to be interacted with.
