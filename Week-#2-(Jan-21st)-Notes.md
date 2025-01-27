@@ -27,8 +27,18 @@ NMAP will send "arp pings" (Reverse ARP Requests?) which can be disabled using -
 
 ## Host Discovery Lab
 
-* Ping Sweep Script #1
+### Ping Sweep Script #1
   * Uses a for loop with a range of 2 to 50 to ping one packet to each address, greps for lines with wanted information (cutting and trimming unwanted strings) then forwarding the results to a text file.
 * <img src=https://github.com/user-attachments/assets/058ba782-f64a-49f4-ae5a-9d49a63dc31b width=500px>
 * <img src=https://github.com/user-attachments/assets/03cccacb-0641-473d-9ba6-786c8bafd844 width=500px>
 
+### Ping Sweep Script #2
+  * Uses the fping command with a range between .5.2 and .5.50, greps for lines with wanted information then forwarding the results to a text file.
+* <img src=https://github.com/user-attachments/assets/77790cbf-0a4c-420d-aa17-c99e65ecb7c9 width=500px>
+
+### Ping Sweep Script #3
+  * Uses a for loop with a range of 2 to 50 in combination with nmap to ping scan (without DNS resolution) each address, uses awk to cut and select the desired field and then directs the results to a text file.
+* <img src=https://github.com/user-attachments/assets/6c59dfaf-98b6-442b-bdb3-98d207dc4712 width=500px>
+### Reflection
+* I had trouble with fping initially, but I realized if I narrowed down the flags I was using, it would make things much easier.
+* Same problem above applies to the NMAP script I made, more so that it took me a minute to think to use awk.
