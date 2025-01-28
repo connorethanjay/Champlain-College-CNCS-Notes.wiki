@@ -9,3 +9,7 @@
   * Accepting SNMP traffic from network monitoring VM (NMON01), forwarding to AD01.
 * <img src=https://github.com/user-attachments/assets/6963be33-8502-48ed-aff5-74155a42f6b3 width=500px>
 
+***
+
+* Querying AD01 for statistics & uptime via NMON01 with SNMPwalk.
+<img src=https://github.com/user-attachments/assets/5f730517-718f-4973-93be-b2230e18e5e7 width=1000px>
