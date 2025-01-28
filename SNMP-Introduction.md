@@ -1,4 +1,4 @@
-## Enabling SMNP on PfSense
+## Enabling SNMP on PfSense
 * SNMP Daemon must be enabled.
   * Community String must be changed.
   * Set the binding interface to the LAN interface for internal hosts.
