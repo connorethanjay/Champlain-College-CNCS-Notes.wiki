@@ -25,3 +25,9 @@ Examples of equivalent commands:
 * #1. set service dns forwarding listen-address 172.16.50.2 (50.2 is the DMZ Interface address)
 * #2. set service dns forwarding allow-from 172.16.50.0/29 (Allowing forwarding from the DMZ subnet)
 * #3. set service dns forwarding system (Allows DNS forwarding)
+
+### Forwarding log messages to a remote syslog server
+
+* #1. set system syslog host xxx.xxx.xxx.xxx **_(remote syslog server IP)_** facility XXXX **_(The type of log message, eg. failed logins)_** level XXXX **_(Severity Level)_**
+* #2. commit
+* #3. save
