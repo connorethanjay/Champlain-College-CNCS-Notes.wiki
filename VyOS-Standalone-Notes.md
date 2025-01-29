@@ -6,6 +6,7 @@ Examples of equivalent commands:
 * configure (VyOS) = configure terminal (Cisco)
 * commit + save (VyOS) = copy running-config startup-config (Cisco)
 * show interfaces (VyOS) = show ip interfaces brief (Cisco) or show ip interfaces (Cisco, more detailed information)
+* set system login user [username] authentication plaintext-password [password] (VyOS) = Varying methods in Cisco. Eg. password [password] in VTY or Console line.
 * set system host-name _**hostname**_ (VyOS) = hostname _**hostname**_ (Cisco)
 * set interfaces ethernet eth0 description "XYZ" (VyOS) = (config-if)# description "XYZ" (Cisco)
 * set interfaces ethernet ethX address IPADDRESS/MASK (VyOS) = (config-if)# ip address xxx.xxx.xxx.xxx xxx.xxx.xxx.xxx
