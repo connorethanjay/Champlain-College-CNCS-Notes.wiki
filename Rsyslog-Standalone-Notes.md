@@ -12,3 +12,8 @@ To check if rsyslog is listening, use Netstat, optionally with the -tupan option
 To configure an rsyslog client (the client must have rsyslog installed), create a .conf file in /etc/rsyslog.d/ and write user.notice @xxx.xxx.xxx.xxx (Where xxx.xxx.xxx.xxx is your rsyslog server). Note that @ is for UDP, and @@ is for TCP. The term "user" determines the syslog facility and notice determines the priority of the message.
 
 You can use the logger command to send a message. Example being logger -t (the -t flag tags the message with the next string you write, eg. test) = logger -t test "XYZ"
+## Logging authorization
+
+Within the remote-syslog client config file, adding authpriv.* @xxx.xxx.xxx.xxx (the specified remote-syslog server IP) will send all logs relating to logins (failed logins for example) to the remote syslog server.
+
+*<img src=https://github.com/user-attachments/assets/09ef786c-78b0-4fa5-97a3-e1d5fd85dcfe width=500px>
