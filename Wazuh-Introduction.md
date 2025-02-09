@@ -11,6 +11,14 @@ Wazuh is a free and open-source network security platform used to prevent / dete
 
 ## Deploying a RHEL-based Agent
 * In our specific use case, we select the amd64-RPM package option for our host Web01 (Since it is an x86-64 Rocky Linux host).
-* We also need to enter the IP address / Hostname (depending on your environment), and preferably the hostname. We will also select the Linux group that I created earlier (Created by navigating to Management > Groups)
+* We also need to enter the IP address / Hostname (depending on your environment) of our server, and preferably the hostname of our client. We will also select the Linux group that I created earlier (Created by navigating to Management > Groups)
 * Copy the agent installation command that Wazuh generates for the host. This installation is tailored for the particular host you are adding. Do not reuse it for other hosts.
 * Once completely installed, you will need to start and enable the Wazuh-agent service.
+
+## Viewing security events
+
+Agents > _Your host of choice_ > Security Events
+
+In this example, I am viewing a failed login with a nonexistent user account.
+
+<img src=https://github.com/user-attachments/assets/9f72bdb2-9e9a-4eb3-a873-43ecd30d1211 width=65%>
