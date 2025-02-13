@@ -38,9 +38,9 @@ In the lab, we needed to link libraries that were not initially linked.
 
 Without linking, the compiling will of course fail. 
 
-<img src=https://github.com/user-attachments/assets/4de1815c-4950-4434-9ef0-c968dc7db19c width=60%
+<img src=https://github.com/user-attachments/assets/4de1815c-4950-4434-9ef0-c968dc7db19c width=60%>
 
 When you link the libraries, the compiling will succeed.
 
-<img src=https://github.com/user-attachments/assets/a4369387-f48f-419a-ab20-562cf7c0d823 width=60%
+<img src=https://github.com/user-attachments/assets/a4369387-f48f-419a-ab20-562cf7c0d823 width=60%>
 
