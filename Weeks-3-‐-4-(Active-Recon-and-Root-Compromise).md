@@ -32,7 +32,7 @@ Then wget the file via the ip address and path of our Kali Linux VM. eg http://1
 
 <img src=https://github.com/user-attachments/assets/b383a5e1-1990-41d5-88e0-447ffa8f93a1 width=60%>
 
-## Compiling a C file
+## Compiling a C executable
 
 In the lab, we needed to link libraries that were not initially linked. 
 
