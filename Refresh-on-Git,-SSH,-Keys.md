@@ -11,3 +11,11 @@
 
 <img src=https://github.com/user-attachments/assets/8423ad12-157e-478c-aa64-6d0138b48adc width=65%>
 
+## Git
+
+* Git clone - Downloads the Github repository to your files.
+* Git pull - If you have access to the repository, it will pull the latest changes
+---
+* Git add . - Stages all new files to the queue for the repository
+* Git commit - Essentially making a savepoint prior to making a new change to the repository.
+* Git push - Making a new change to the repository by pushing the latest changes to the repository.
