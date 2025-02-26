@@ -4,11 +4,6 @@ Ansible is an open-source software suite for automating IT systems and the deplo
 
 Ansible configuration is done in the YML file format.
 
-Example (Minus the bullet points):
+Example:
 
-* [webserver]
-* ansible01-connorjay
-* [mailserver]
-* ansible02-connorjay
-* [fileserver]
-* ansible02-connorjay
+<img src=https://github.com/user-attachments/assets/4d210e14-3c2a-4c45-8df1-477640206d29 width=20%>
