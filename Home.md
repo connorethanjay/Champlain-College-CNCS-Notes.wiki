@@ -16,4 +16,3 @@ My name is Connor. I'm an expected 2026 Graduate of Champlain College, and curre
 * [[General]]
 * [[Projects]]
 * [[Classwork]]
-* [[Employment]]
