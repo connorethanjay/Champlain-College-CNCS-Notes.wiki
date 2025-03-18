@@ -1,0 +1,1 @@
+Weevely is a "weaponized" web shell designed for remote-shell access to a web server after the threat actor is able to get initial access to the server.
