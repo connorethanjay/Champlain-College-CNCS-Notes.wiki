@@ -1,4 +1,4 @@
-## Pippin Lab Reflection
+## Pippin Lab Reflection (Short, need to move onto other labs)
 
 * Lock down MySQL / MariaDB Databases
   * The Administrator of the Pippin Server should not have used the same password for both the peregrin.took user as the root user. This allowed me to get root access into the MariaDB database (then getting user hashes which could be cracked)
