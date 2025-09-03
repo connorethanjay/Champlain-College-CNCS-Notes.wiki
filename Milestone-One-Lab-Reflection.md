@@ -6,9 +6,18 @@ Prior to installing VMWare ESXi onto the host, I attempted to load the ISO as vi
 
 I assigned a static IP matching my host IP address in the table (.3.208) and a hostname of super8.
 
+I then created a datastore using the larger of the two drives, added a folder for ISOs, and uploaded ISOs.
+
+Then, I created a vSwitch and new port group for our internal VMs.
+
 Milestone #1 Deliverable #1 (Logged into ESXi host)
 <img alt="{62AF9741-1CA2-416F-A950-50FC995DB0C1}" src="https://github.com/user-attachments/assets/106e549f-92dd-45eb-8cbe-53c3de8e0fc6" />
 
 Milestone #1 Deliverable #2 (Created a second datastore with ISOs folder, uploaded specified ISO files)
 
 <img alt="{ECF363C9-AE6C-4FC6-A140-548972FCA86B}" src="https://github.com/user-attachments/assets/9e03f46d-2577-4eae-a20f-c20af90f1517" />
+
+Milestone #1 Deliverable #3 (Created a new vSwitch and port group)
+
+<img alt="{72C4B3BE-9039-4095-B595-D82144B5FE04}" src="https://github.com/user-attachments/assets/ee17be48-c834-42f7-93b7-df7754e6273b" />
+
