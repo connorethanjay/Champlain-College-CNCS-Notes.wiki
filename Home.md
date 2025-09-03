@@ -1,11 +1,11 @@
 # Champlain College CNCS Notes
 
-This is a work-in-progress journal of my work at Champlain College and will include topics such as class labs and my notes.
+This is a journal of my courses at Champlain College and will include topics such as class labs and my notes.
 
-My Cisco CCNP Enterprise Certification Study and Skills Development Home-Lab (which are both slowly becoming more actively maintained since I am actively learning new material in those topics) are linked below. 
+My Cisco CCNP Enterprise Certification Study and Commonality Lab are both becoming more actively maintained as I am learning new material in those topics. Those are linked below. 
 
 * [Cisco CCNP Enterprise Certification Study](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study)
-* [Skills Development Home-Lab](https://github.com/JellenHammer/Skills-Development-Home-Lab)
+* [Commonality Lab](https://github.com/JellenHammer/Skills-Development-Home-Lab)
 
 
 ## Who am I?
