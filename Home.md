@@ -10,7 +10,7 @@ My Cisco CCNP Enterprise Certification Study and Commonality Lab are both becomi
 
 ## Who am I?
 
-My name is Connor. I'm an expected 2026 Graduate of Champlain College, and currently the Supervisor for the Student Network Systems Engineering team at the College's Leahy Center for Digital Forensics and Cybersecurity as of 2024. I've had a penchant for computer networking since high school and I have had the passion of learning how everything around me works and how to deconstruct it ever since I was little. My father encouraged me to put my attitude to use as I got older, and I began a journey I never would have imagined.
+My name is Connor. I'm an expected 2026 Graduate of Champlain College, and as of the 2025-2026 school year working for Simpleroute as a Junior Solutions Engineer. I was previously the team lead for the Network Systems Engineering team at the Champlain College affiliated Leahy Center. I've had a penchant for computer networking since high school and I have had the passion of learning how everything around me works and how to deconstruct it ever since I was little. My father encouraged me to put my attitude to use as I got older, and I began a journey I never would have imagined.
 
 # Table of Contents
 * [[General]]
