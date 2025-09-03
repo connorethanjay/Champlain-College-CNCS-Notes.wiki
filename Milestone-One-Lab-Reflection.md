@@ -6,5 +6,9 @@ Prior to installing VMWare ESXi onto the host, I attempted to load the ISO as vi
 
 I assigned a static IP matching my host IP address in the table (.3.208) and a hostname of super8.
 
-Milestone #1 - Deliverable #1
+Milestone #1 Deliverable #1 (Logged into ESXi host)
 <img alt="{62AF9741-1CA2-416F-A950-50FC995DB0C1}" src="https://github.com/user-attachments/assets/106e549f-92dd-45eb-8cbe-53c3de8e0fc6" />
+
+Milestone #1 Deliverable #2 (Created a second datastore with ISOs folder, uploaded specified ISO files)
+
+<img alt="{ECF363C9-AE6C-4FC6-A140-548972FCA86B}" src="https://github.com/user-attachments/assets/9e03f46d-2577-4eae-a20f-c20af90f1517" />
