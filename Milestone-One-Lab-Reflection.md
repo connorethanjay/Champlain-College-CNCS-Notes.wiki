@@ -12,7 +12,7 @@ Then, I created a vSwitch and new port group for our internal VMs.
 
 ***
 
-I installed PfSense and set the IP addressing information based on the assigned information in the table. I also performed a minimal installation of Xubuntu on the MGMT-01 VM, then took a snapshot after powering off the VM and removing the ISO file.
+I installed PfSense and set the IP addressing information based on the assigned information in the table. I also performed a minimal installation of Xubuntu on the MGMT-01 VM, then took a snapshot after powering off the VM and removing the ISO file. Afterwards, I finished up the setup for pfsense via the web interface.
 
 Milestone #1 Deliverable #1 (Logged into ESXi host)
 <img alt="{62AF9741-1CA2-416F-A950-50FC995DB0C1}" src="https://github.com/user-attachments/assets/106e549f-92dd-45eb-8cbe-53c3de8e0fc6" />
@@ -26,3 +26,6 @@ Milestone #1 Deliverable #3 (Created a new vSwitch and port group)
 <img alt="{72C4B3BE-9039-4095-B595-D82144B5FE04}" src="https://github.com/user-attachments/assets/ee17be48-c834-42f7-93b7-df7754e6273b" />
 
 Milestone #1 Deliverable #4 (Proof of connectivity)
+
+<img width="687" height="392" alt="{D3E4BA8B-9612-4D8B-A363-41600ACCC64C}" src="https://github.com/user-attachments/assets/fd0fd70f-8a68-46ac-8069-b332ce442b63" />
+
