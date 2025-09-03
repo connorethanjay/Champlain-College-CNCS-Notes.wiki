@@ -23,3 +23,8 @@ B.S. in Computer Networking and Cybersecurity
 * [[SEC-350-01]] - Network and Security Controls
 * [[SEC-335-01]] - Ethical Hacking & Penetration Testing
 * [[SYS-265-02]] - System Administration & Network Services II
+
+### Fall 2025
+* [[SYS-350-01]] - Enterprise Virtualization
+* [[SEC-480-01]] - Advanced Ethical Hacking
+* [[NET-499-81]] - **CCNP ENCOR Preparatory Study**
