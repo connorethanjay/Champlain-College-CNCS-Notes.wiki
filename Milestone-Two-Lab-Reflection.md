@@ -17,3 +17,6 @@ Deliverable #2. VCSA Version & Build
 Deliverable #3. AD SSO via LDAPS
 
 <img width=50% alt="Screenshot 2025-09-16 at 10 29 22 AM" src="https://github.com/user-attachments/assets/46bd734c-fa53-4c87-953c-4af952256a43" />
+
+<img width=50% alt="Screenshot 2025-09-17 at 9 15 15 AM" src="https://github.com/user-attachments/assets/e7c7a559-ed76-4f3a-847d-b250f6f6be58" />
+
