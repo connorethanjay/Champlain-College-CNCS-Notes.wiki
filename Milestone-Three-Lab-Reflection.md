@@ -1,0 +1,3 @@
+I had previously set up a vSphere environment in the Commonality Lab, as I am proceeding to develop my capstone. I took some time to deploy both OPNSense and PFSense in order to evaluate which one I would like to use, and decided on OPNSense. This may or may not have been a poor decision, since adding or changing an interface will wipe your configuration (if not installed) or restarts the VM (if installed).
+
+Once 
