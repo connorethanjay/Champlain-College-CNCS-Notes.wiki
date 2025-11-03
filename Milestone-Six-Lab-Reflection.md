@@ -2,4 +2,4 @@
 
 Deliverable #1 - Server Manager (Local Server) page, displaying general information.
 
-<img width=40% alt="image" src="https://github.com/user-attachments/assets/c1b7add7-c045-4209-bd19-b540a664920a" />
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/c1b7add7-c045-4209-bd19-b540a664920a" />
