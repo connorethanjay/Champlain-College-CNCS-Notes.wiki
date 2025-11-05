@@ -21,3 +21,5 @@ Deliverable #7 - Creating a Windows linked clone (note - Had to manually change 
 
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/c2aa9ab2-40d8-4000-ad49-b25e0cce0a91" />
 
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/806086a0-3e69-49ee-b9b4-fa844658de41" />
+
