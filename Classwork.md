@@ -27,4 +27,4 @@ B.S. in Computer Networking and Cybersecurity
 ### Fall 2025
 * [[SYS-350-01]] - Enterprise Virtualization
 * [[SEC-480-01]] - Advanced Ethical Hacking
-* [[NET-499-81]] - **CCNP ENCOR Preparatory Study**
+* [NET-499-81](https://github.com/connorethanjay/NET-499-CCNP-ENCOR-Preparatory-Study) - **CCNP ENCOR Preparatory Study**
