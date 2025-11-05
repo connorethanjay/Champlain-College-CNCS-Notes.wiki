@@ -5,7 +5,14 @@ I slightly modified the initial preparation script to change the hostname to sys
 Differencing disks / linked clone VMs are not unfamiliar to me as I learned how to create these in CIS158 back at the Eastern Center. Very useful for  quick deployments when you don't want a lot of space taken up.
 
 Deliverable #1 - Read-only permissions for the ubuntu VM's virtual hard disk.
+
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/aee94075-f237-4667-8819-262dbce76f08" />
 
 Deliverable #2 - Functional linked clone & disk size.
+
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/3ca0428b-f0d3-443d-ac54-5959116ded38" />
+
+Deliverable #3 to #6 - Powershell commands.
+
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/51ae39fd-196e-4a76-a2e9-b027621f9497" />
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/e256eed1-64d4-4beb-945f-f3a1a0367161" />
