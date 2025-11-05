@@ -16,3 +16,8 @@ Deliverable #3 to #6 - Powershell commands.
 
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/51ae39fd-196e-4a76-a2e9-b027621f9497" />
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/e256eed1-64d4-4beb-945f-f3a1a0367161" />
+
+Deliverable #7 - Creating a Windows linked clone (note - Had to manually change VM hardware eg. processor core amount from 1 to 2, and boot options to start with HDD).
+
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/c2aa9ab2-40d8-4000-ad49-b25e0cce0a91" />
+
