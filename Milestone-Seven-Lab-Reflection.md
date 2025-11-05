@@ -2,5 +2,10 @@
 
 I slightly modified the initial preparation script to change the hostname to sys350-ubuntu. I didn't make many other changes since the script was already complete as is, and I am not sure the differences in the names of the packages ubuntu offers compared to Fedora or Gentoo. If I had more time I would look for packages to add.
 
+Differencing disks / linked clone VMs are not unfamiliar to me as I learned how to create these in CIS158 back at the Eastern Center. Very useful for  quick deployments when you don't want a lot of space taken up.
+
 Deliverable #1 - Read-only permissions for the ubuntu VM's virtual hard disk.
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/aee94075-f237-4667-8819-262dbce76f08" />
+
+Deliverable #2 - Functional linked clone & disk size.
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/3ca0428b-f0d3-443d-ac54-5959116ded38" />
