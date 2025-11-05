@@ -1,11 +1,16 @@
-3:06 AM - This will all be done via nested virtualization under a Windows Server 2025 VM (hosted on my ESXi cluster). Apologies for the delay in submitting this lab as I have been incredibly busy with just about everything. Work, classes, capstone. I am not sure how much more I can do before I crumble.
+3:06 AM - This will all be done via nested virtualization under a Windows Server 2025 VM (hosted on my ESXi cluster). Apologies for the delay in submitting this lab as I have been incredibly busy with just about everything. Work, classes, capstone.
 
 I installed HyperV and the RSAT Management Tools via the Server Manager's Add Roles and Features tab, as usual. This is typical for a Windows Server Role.
+
 Windows Admin Center is installed by running an executable. The majority of the options you can leave as default, but change your certificate to self-signed since you do not already have a certificate on the machine. The self-signed certificate will not last more than 60 days but it will work for now.
 
-Configuring the network adapters in Hyper-V was pretty straight forward, very similar to an ESXi host. I skipped the initial configuration wizard, then added an external V-Switch (assigned to the virtual ethernet on my VM) for the WAN, and an internal V-Switch not assigned to any interfaces for the LAN network.
+Configuring the network adapters in Hyper-V was pretty straight forward, very similar to an ESXi host. I skipped the initial configuration wizard, then added an external V-Switch (assigned to the virtual ethernet on my VM) for the WAN, and an internal V-Switch not assigned to any interfaces for the LAN network. I did have to adjust the port-group I decided to use (CNCS-STU-Sandbox) on ESXi-02 in order to accommodate the SYS350 environment I am building. The settings adjusted were the following:
 
-Installing OPNSense is the same as before.
+* Promiscuous Mode = Accept
+* MAC address changes = Accept
+* Forged transmits = Accept
+
+Installing OPNSense is the same as before. However, I decided to wipe that clean and use VyOS instead so I could get a bit of a refresher.
 
 
 Deliverable #1 - Server Manager (Local Server) page, displaying general information.
