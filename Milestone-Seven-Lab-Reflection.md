@@ -1,6 +1,6 @@
 ## Reflection
 
-I slightly modified the initial preparation script to change the hostname to sys350-ubuntu. I didn't make many other changes since the script was already complete as is, and I am not sure the differences in the names of the packages ubuntu offers compared to Fedora or Gentoo. If I had more time I would look for packages to add.
+I slightly modified the initial preparation script to change the hostname to sys350-ubuntu. I didn't make many other changes since the script was already complete as is, and I am not sure the differences in the names of the packages ubuntu offers compared to Fedora or Gentoo. If I had more time I would look for packages to add. Also one difference - Using the LAN network to start, and switching to WAN with powershell for deliverable #3.
 
 Differencing disks / linked clone VMs are not unfamiliar to me as I learned how to create these in CIS158 back at the Eastern Center. Very useful for  quick deployments when you don't want a lot of space taken up.
 
