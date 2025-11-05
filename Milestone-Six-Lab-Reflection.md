@@ -10,7 +10,7 @@ Configuring the network adapters in Hyper-V was pretty straight forward, very si
 * MAC address changes = Accept
 * Forged transmits = Accept
 
-Installing OPNSense is the same as before. However, I decided to wipe that clean and use VyOS instead so I could get a bit of a refresher.
+Installing OPNSense is the same as before. However, I decided to wipe that clean and use VyOS instead so I could get a bit of a refresher. I configured VyOS to serve DHCP, DNS Forwarding, and also use NAT Masquerading.
 
 
 Deliverable #1 - Server Manager (Local Server) page, displaying general information.
