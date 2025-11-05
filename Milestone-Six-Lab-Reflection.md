@@ -20,3 +20,7 @@ Deliverable #1 - Server Manager (Local Server) page, displaying general informat
 Deliverable #2 - Windows Admin Center (The side-panel looks an awful lot like the Microsoft Azure Admin Portal!)
 
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/59fe34db-0ac8-4b7a-a27c-7c715a945819" />
+
+Deliverable #3 - Internet access from nested Windows VM > VyOS > ESXi Port Group > Access Layer Switches > Dist > Core > Routers > Edge Firewall > Internet
+
+<img width="665" height="550" alt="image" src="https://github.com/user-attachments/assets/77fb9a7d-7e63-4037-9fed-3f010f377f18" />
