@@ -11,6 +11,8 @@ Openstack is an open-source cloud-computing platform similar to VMWare ESXi, Pla
   * This will deploy the VM as a Microstack control node, providing the management interface
   * Example during command execution:
   * <img width=60% alt="image" src="https://github.com/user-attachments/assets/04554eed-b3db-4cad-b056-42a6ecb1b949" />
+* sudo snap get microstack config.credentials.password
+  * This will display the web gui's admin password.
 
 ## Reflection
 
@@ -45,3 +47,12 @@ Deliverable #4: Creating a "tiny" instance
 Deliverable #5: Console access
 
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/d5828258-37e2-4c8d-a89b-1e6cbc003768" />
+
+Deliverable #6: I can't get in via SSH (for some reason, none of the instances allow me to SSH in, even with the created key pairs, so I will demo this with the console)
+
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/ae0e1aeb-030a-4b10-8b08-41f804e16226" />
+
+Deliverable #7: Network Topology in Microstack
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/3d6e0799-9f54-4ebc-8479-8119166a86eb" />
+
+Deliverable #8: This reflection!
