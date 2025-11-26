@@ -37,8 +37,8 @@ Deliverable #4: Creating a "tiny" instance
 * Allocating instance source (template to use)
 * <img width=60% alt="image" src="https://github.com/user-attachments/assets/b50db833-b13e-4a6e-8286-90c295224c2a" />
 * Setting allocated compute resources
-* <img width=60% alt="image" src="https://github.com/user-attachments/assets/96d7eee5-32a1-4809-91e8-a350f579b901" />
+* <img width=60% alt="image" src="https://github.com/user-attachments/assets/96d7eee5-32a1-4809-91e8-a350f579b901"/>
 * Allocating networks
-* <img width=60% alt="image" src="https://github.com/user-attachments/assets/4c485ee0-0cc5-41e9-bc59-42e4116acbbb" />
+* <img width=60% alt="image" src="https://github.com/user-attachments/assets/4c485ee0-0cc5-41e9-bc59-42e4116acbbb"/>
 * Next.. Next.. until we get to Key Pair, create a key pair so we can SSH into the instance:
-* <img width=60% alt="image" src="https://github.com/user-attachments/assets/e66ff1cb-63fb-4fe3-8012-a2a6ac61a912" />
+* <img width=60% alt="image" src="https://github.com/user-attachments/assets/e66ff1cb-63fb-4fe3-8012-a2a6ac61a912"/>
