@@ -21,3 +21,24 @@ I spent quite a lot of time trying to deploy Openstack via the Openstack snap, r
 Deliverable #1: Remote access - DWService is preferred on Commonality Lab infrastructure
 
 <img width=80% alt="image" src="https://github.com/user-attachments/assets/97a20528-670e-4163-b53c-5fab6523a069" />
+
+Deliverable #2 (Unsuccessful as of 11/26/2025): SSH Access to Microstack Instance
+
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/bab39456-70a1-4852-a12e-acc3de489355" />
+
+Deliverable #3: Overview
+
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/c6a44456-c929-4ea6-ab81-d3f616bd6b91" />
+
+Deliverable #4: Creating a "tiny" instance
+
+* Naming the instance
+* <img width=60% alt="chrome_4dLq8f8EzP" src="https://github.com/user-attachments/assets/180f23d0-7da2-4c0c-835d-9d88a2d186b8" />
+* Allocating instance source (template to use)
+* <img width=60% alt="image" src="https://github.com/user-attachments/assets/b50db833-b13e-4a6e-8286-90c295224c2a" />
+* Setting allocated compute resources
+* <img width=60% alt="image" src="https://github.com/user-attachments/assets/96d7eee5-32a1-4809-91e8-a350f579b901" />
+* Allocating networks
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/4c485ee0-0cc5-41e9-bc59-42e4116acbbb" />
+* Next.. Next.. until we get to Key Pair, create a key pair so we can SSH into the instance:
+* <img width=60% alt="image" src="https://github.com/user-attachments/assets/e66ff1cb-63fb-4fe3-8012-a2a6ac61a912" />
