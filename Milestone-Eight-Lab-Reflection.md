@@ -53,6 +53,7 @@ Deliverable #6: I can't get in via SSH (for some reason, none of the instances a
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/ae0e1aeb-030a-4b10-8b08-41f804e16226" />
 
 Deliverable #7: Network Topology in Microstack
+
 <img width=60% alt="image" src="https://github.com/user-attachments/assets/3d6e0799-9f54-4ebc-8479-8119166a86eb" />
 
 Deliverable #8: This reflection!
