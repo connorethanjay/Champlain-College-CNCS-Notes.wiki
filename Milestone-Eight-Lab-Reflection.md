@@ -42,3 +42,6 @@ Deliverable #4: Creating a "tiny" instance
 * <img width=60% alt="image" src="https://github.com/user-attachments/assets/4c485ee0-0cc5-41e9-bc59-42e4116acbbb"/>
 * Next.. Next.. until we get to Key Pair, create a key pair so we can SSH into the instance:
 * <img width=60% alt="image" src="https://github.com/user-attachments/assets/e66ff1cb-63fb-4fe3-8012-a2a6ac61a912"/>
+Deliverable #5: Console access
+
+<img width=60% alt="image" src="https://github.com/user-attachments/assets/d5828258-37e2-4c8d-a89b-1e6cbc003768" />
