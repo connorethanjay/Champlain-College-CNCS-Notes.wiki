@@ -28,4 +28,6 @@
   * [[SYS-350-01]] - Enterprise Virtualization
   * [[SEC-480-01]] - Advanced Ethical Hacking
   * [NET-499-81](https://github.com/connorethanjay/NET-499-CCNP-ENCOR-Preparatory-Study) - **CCNP ENCOR Preparatory Study**
-  * [CCC-410ITS-01](https://github.com/connorethanjay/Commonality-Lab) - **Capstone Design - Commonality Lab**
+  * [CCC-410ITS-01](https://github.com/connorethanjay/LabScale) - **Capstone Design - LabScale**
+* ### Spring 2026 (Final Semester)
+  * [[SYS-360-01]] - Cloud Admin & Deploy
