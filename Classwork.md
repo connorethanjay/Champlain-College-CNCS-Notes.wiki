@@ -31,4 +31,4 @@
   * [CCC-410ITS-01](https://github.com/connorethanjay/LabScale) - **Capstone Design - LabScale**
 * ### Spring 2026 (Final Semester)
   * [[SYS-360-01]] - Cloud Admin & Deploy
-  * [[CCC-412-01] - Capstone II
+  * [[CCC-412-01]] - Capstone II
