@@ -43,10 +43,16 @@ LabScale Dashboard Network Panel:
 
 LabScale Dashboard Users Panel:
 
-<img width="3200" height="1730" alt="image" src="https://github.com/user-attachments/assets/78a070cc-c7c9-46a1-a6c3-92dc32b81ff6" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/78a070cc-c7c9-46a1-a6c3-92dc32b81ff6" />
 
 LabScale Dashboard Realms Panel:
 
-<img width="3200" height="1730" alt="image" src="https://github.com/user-attachments/assets/17bd4408-7036-43d9-b00a-02fa66499812" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/17bd4408-7036-43d9-b00a-02fa66499812" />
 
 LabScale Dashboard Groups Panel:
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/df0e2ac4-5aae-47f7-b629-e1f2408d70b0" />
+
+LabScale Dashboard Permissions Panel:
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/4fbc8000-22f2-4a92-b11c-954f285e7e40" />
