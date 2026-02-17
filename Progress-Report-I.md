@@ -28,3 +28,25 @@ LabScale Dashboard Login Screen:
 LabScale Dashboard Admin Panel:
 
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/18ff15f5-9ed5-4765-9359-768cfce959ff" />
+
+LabScale Dashboard Nodes Panel:
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/aaab7684-bfbc-4382-95d7-10dbfd947693" />
+
+LabScale Dashboard Storage Panel:
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/f30c9cdb-31e8-46ba-87f0-d914279c01b2" />
+
+LabScale Dashboard Network Panel:
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/c3a25275-df73-4318-9632-f82d0b64b312" />
+
+LabScale Dashboard Users Panel:
+
+<img width="3200" height="1730" alt="image" src="https://github.com/user-attachments/assets/78a070cc-c7c9-46a1-a6c3-92dc32b81ff6" />
+
+LabScale Dashboard Realms Panel:
+
+<img width="3200" height="1730" alt="image" src="https://github.com/user-attachments/assets/17bd4408-7036-43d9-b00a-02fa66499812" />
+
+LabScale Dashboard Groups Panel:
