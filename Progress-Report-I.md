@@ -19,7 +19,7 @@ Dark Mode:
 
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/d7a00aed-b6bd-460d-925e-8b56d7a9d1dc" />
 
-### LabScale Dashboard
+### LabScale Dashboard (VM, CT, and Console panel will be displayed in Progress Report II for the Student / Faculty users)
 
 LabScale Dashboard Login Screen:
 
