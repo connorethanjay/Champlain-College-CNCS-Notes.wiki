@@ -4,6 +4,8 @@
 * Created Demo Student and Demo Faculty users / groups / permissions (https://demo.labscale.io)
 * Released LabScale Dashboard v1.0.0 to the public. Sent out API tokens to select faculty and students for testing (https://dash.labscale.io).
 
+## Photos:
+
 ### LabScale Dashboard
 
 LabScale Dashboard Student Home:
