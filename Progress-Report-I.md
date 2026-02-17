@@ -15,6 +15,8 @@ Light Mode:
 
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/31e0f3b0-c0b5-447b-a466-de61d262af1f" />
 
+Dark Mode:
+
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/d7a00aed-b6bd-460d-925e-8b56d7a9d1dc" />
 
 ### LabScale Dashboard
