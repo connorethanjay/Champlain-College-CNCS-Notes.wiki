@@ -9,22 +9,24 @@ Over the course of this first progress report for the LabScale senior capstone p
 
 ## Photos:
 
-### LabScale.io
-
-Light Mode:
-
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/31e0f3b0-c0b5-447b-a466-de61d262af1f" />
-
-Dark Mode:
-
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/d7a00aed-b6bd-460d-925e-8b56d7a9d1dc" />
-
 ### LabScale Dashboard
 
-LabScale Dashboard Login Screen:
+LabScale Dashboard Student Home:
 
-<img width="75%" alt="Login Screen" src="https://github.com/user-attachments/assets/7f400bfe-d8bf-4304-b8fb-c8c85979f036" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/5588e8f5-a2e6-46cc-9848-9a194a914831" />
 
-LabScale Dashboard Admin Panel:
+LabScale Dashboard Student Console (in-use):
 
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/18ff15f5-9ed5-4765-9359-768cfce959ff" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/10638dd3-4083-44ed-804e-2c219f772938" />
+
+LabScale Dashboard Faculty Home:
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/4813f810-da8a-461c-bfa0-1270cc9892a0" />
+
+LabScale Dashboard Faculty VM Tab:
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/abc161f3-2303-49ef-952b-a1af21bf70b8" />
+
+LabScale Dashboard Faculty Console (displaying accessible resources)
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/a84e5dfe-98d0-43ec-947d-5bb4b688d22f" />
