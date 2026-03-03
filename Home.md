@@ -2,10 +2,10 @@
 
 This is a journal of my courses at Champlain College and will include topics such as class labs and my notes.
 
-My Cisco CCNP Enterprise Certification Study and Commonality Lab are both becoming more actively maintained as I am learning new material in those topics. Those are linked below. 
+My Cisco CCNP Enterprise Certification Study and Capstone project (LabScale) are both becoming more actively maintained as I am learning new material in those topics. Those are linked below. 
 
 * [Cisco CCNP Enterprise Certification Study](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study)
-* [Commonality Lab](https://github.com/JellenHammer/Skills-Development-Home-Lab)
+* [LabScale](https://github.com/JellenHammer/Skills-Development-Home-Lab)
 
 
 ## Who am I?
