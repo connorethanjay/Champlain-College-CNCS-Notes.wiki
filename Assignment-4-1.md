@@ -13,3 +13,7 @@ Deliverable #3. Cat file on volume
 Deliverable #4. Snapshot completed
 
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/227bd568-5bdf-4f96-bd10-95b698b07f27" />
+
+Deliverable #5. Restored file
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/97224997-1c42-4204-89d4-258cd572291c" />
