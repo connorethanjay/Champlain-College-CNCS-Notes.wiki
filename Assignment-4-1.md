@@ -9,3 +9,7 @@ Deliverable #2. Attaching volume
 Deliverable #3. Cat file on volume
 
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/f2bab6a0-3ffb-4cfc-831b-e12966e4f470" />
+
+Deliverable #4. Snapshot completed
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/227bd568-5bdf-4f96-bd10-95b698b07f27" />
