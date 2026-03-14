@@ -6,3 +6,4 @@ Deliverable 01. Site loaded with HTTPS
 
 Deliverable 02. Qualsys SSL Report
 
+<img width="1066" height="616" alt="image" src="https://github.com/user-attachments/assets/d8f4e3aa-02fa-4900-92d2-920518f6197d" />
