@@ -1,4 +1,4 @@
-### Cloud Computing Risks Writeup
+# Cloud Computing Risks Writeup
 
 ## Policy and Organizational Risks
 A mid-sized healthcare company migrates its patient records system to a proprietary cloud platform, deeply integrating with the vendor's custom APIs and data formats. Two years later, the vendor announces a 40% price increase, and the company discovers that migrating away would require a full system rebuild, effectively locking them in. This is a provider lock-in scenario further affected by compliance pressure, since HIPAA obligations mean they also cannot afford gaps in service during any transition.
