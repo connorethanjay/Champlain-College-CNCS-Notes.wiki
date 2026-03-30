@@ -1,4 +1,4 @@
-## ABSTRACT
+## Building a Private-Cloud Infrastructure Provider for Technical Educational Institutions
 
 Online technical education serves 300,000+ students annually across institutions of all sizes, yet lacks the datacenter infrastructure that traditional colleges provide. Small and medium institutions face particularly acute challenges: physical datacenters require $500K-$2M capital investment plus ongoing operational expertise. These are resources beyond reach for many programs. This capstone project presents LabScale, a multi-tenant private-cloud infrastructure platform that operates as an educational MSP (Managed Service Provider), providing colleges with outsourced infrastructure similar to how business MSPs provide outsourced IT services, delivering scalable and secure student environments through a pay-per-student model.
 
