@@ -30,7 +30,7 @@ LabScale's architecture derives from five core requirements:
 * Scalability over time.
 * Hosting the official demo for LabScale Infrastructure.
 
-### PHASE 3 (Q1 2027+): PRODUCTION INFRRASTUCTURE
+### PHASE 3 (Q1 2027+): PRODUCTION INFRASTUCTURE
 
 * Complete routing isolation per tenant.
 * Independent OSPF processes per VRF.
