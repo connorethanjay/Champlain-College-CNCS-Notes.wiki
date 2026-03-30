@@ -25,15 +25,15 @@ LabScale's architecture derives from five core requirements:
 
 ### PHASE 2 (Q1 2025 - Q4 2026): SPINE & LEAF DEMO
 
-* ECMP load balancing across spines.
-* Horizontal scalability (add leaf switches).
-* No spanning tree (all links active).
+* Load balancing across spines.
+* Scalability over time.
+* No spanning tree needed yet (demo infrastructure - primarily using L3 links).
 * Hosting the official demo for LabScale Infrastructure.
 
 ### PHASE 3 (Q1 2027+): PRODUCTION INFRRASTUCTURE
 
-* Complete routing isolation per tenant
-* Independent OSPF processes per VRF
+* Complete routing isolation per tenant.
+* Independent OSPF processes per VRF.
 * Separate management planes.
 
 
