@@ -25,9 +25,9 @@ LabScale's architecture derives from five core requirements:
 
 ### PHASE 2 (Q1 2025 - Q4 2026): SPINE & LEAF DEMO
 
+* Sufficient for personal and capstone project use.
 * Load balancing across spines.
 * Scalability over time.
-* No spanning tree needed yet (demo infrastructure - primarily using L3 links).
 * Hosting the official demo for LabScale Infrastructure.
 
 ### PHASE 3 (Q1 2027+): PRODUCTION INFRRASTUCTURE
